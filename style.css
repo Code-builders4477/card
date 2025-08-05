@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #85b8fc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eyes {
+  display: flex;
+  gap: 60px;
+}
+
+.eye {
+  width: 120px;
+  height: 160px;
+  background: #fff;
+  border: 5px solid #333;
+  border-radius: 60% / 70%;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.pupil {
+  width: 40px;
+  height: 40px;
+  background: radial-gradient(circle at center, #222 60%, #000);
+  border-radius: 50%;
+  position: absolute;
+  top: 60px;
+  left: 40px;
+  transition: top 0.05s, left 0.05s;
+}
